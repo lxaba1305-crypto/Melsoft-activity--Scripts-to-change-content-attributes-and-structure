@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+h1 {
+  color: darkgreen;
+}
+
+p {
+  font-size: 1rem;
+}
+
+img {
+  width: 200px;
+  height: auto;
+  margin: 10px 0;
+}
+
+ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+li {
+  margin: 5px 0;
+}
+
+button {
+  margin: 5px 5px 5px 0;
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: lightgray;
+}
